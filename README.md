@@ -371,6 +371,7 @@ MediaCrawler 支持多种数据存储方式，包括 CSV、JSON、JSONL、Excel�
 - **常见问题**：[MediaCrawler 完整文档](https://nanmicoder.github.io/MediaCrawler/)
 - **爬虫入门教程**：[CrawlerTutorial 免费教程](https://github.com/NanmiCoder/CrawlerTutorial)
 - **新闻爬虫开源项目**：[NewsCrawlerCollection](https://github.com/NanmiCoder/NewsCrawlerCollection)
+- **第三方 DeepSeek Harness / MCP 适配器**：[dsh-mediacrawler](https://github.com/xwh-01/dsh-mediacrawler)（社区维护，需单独安装 MediaCrawler；MediaCrawler 的许可证与使用限制仍然适用）
 
 
 ## ⭐ Star 趋势图

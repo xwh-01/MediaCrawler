@@ -328,6 +328,7 @@ Become a sponsor and showcase your product here, getting massive exposure daily!
 - **FAQ**: [MediaCrawler Complete Documentation](https://nanmicoder.github.io/MediaCrawler/)
 - **Crawler Beginner Tutorial**: [CrawlerTutorial Free Tutorial](https://github.com/NanmiCoder/CrawlerTutorial)
 - **News Crawler Open Source Project**: [NewsCrawlerCollection](https://github.com/NanmiCoder/NewsCrawlerCollection)
+- **Third-party DeepSeek Harness / MCP adapter**: [dsh-mediacrawler](https://github.com/xwh-01/dsh-mediacrawler) (community-maintained; requires a separate MediaCrawler installation, whose license and usage restrictions still apply)
 
 
 ## ⭐ Star Trend Chart

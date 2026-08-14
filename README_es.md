@@ -320,6 +320,7 @@ MediaCrawler soporta múltiples métodos de almacenamiento de datos, incluyendo 
 - **Preguntas Frecuentes**: [Documentación Completa de MediaCrawler](https://nanmicoder.github.io/MediaCrawler/)
 - **Tutorial de Rastreador para Principiantes**: [Tutorial Gratuito CrawlerTutorial](https://github.com/NanmiCoder/CrawlerTutorial)
 - **Proyecto de Código Abierto de Rastreador de Noticias**: [NewsCrawlerCollection](https://github.com/NanmiCoder/NewsCrawlerCollection)
+- **Adaptador de terceros para DeepSeek Harness / MCP**: [dsh-mediacrawler](https://github.com/xwh-01/dsh-mediacrawler) (mantenido por la comunidad; requiere una instalación separada de MediaCrawler y siguen aplicándose su licencia y restricciones de uso)
 
 
 ## ⭐ Gráfico de Tendencia de Estrellas
